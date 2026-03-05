@@ -25,3 +25,8 @@ Gained practical experience in using SQL for real-world data analysis and improv
 
 ## Certificate
 The internship certificate is included in this repository.
+
+
+
+
+Link: [file:///C:/Users/guntu/OneDrive/Desktop/Maincrafts%20Certificate%20of%20Internship.pdf](url)
